@@ -1,0 +1,229 @@
+{
+ "club": "Arsenal",
+ "open": "2027-01-01",
+ "close": "2027-02-01",
+ "closes": "11pm on Monday 1 February",
+ "updated": "1 January 2027",
+ "headline": "The reports say left wing. The numbers say striker too.",
+ "sum": "Antonio Nusa is the name everywhere, but Leipzig say he isn't for sale this month. Arsenal's left side is about average for the league. Their striker is slightly below it, and the gap to the best is bigger there.",
+ "need": [
+  [
+   "Arsenal need more up front, not at the back",
+   "They concede the fewest xG in the league. They create the fifth most, down from third last season, and have slipped from 2nd to 11th for set-piece xG.",
+   "Yes"
+  ],
+  [
+   "Left wing is the biggest gap",
+   "Tzolis is at 0.39 xG + xA per 90, without penalties. That's 22nd of the 56 attacking midfielders and wingers with 600 minutes, right by the middle value of 0.38. Eze is at 0.37. Fine, not special.",
+   "Partly"
+  ],
+  [
+   "The striker is good enough",
+   "Havertz is at 0.42 without penalties, 16th of 25 forwards with 600 minutes. Haaland leads on 0.79. Gyökeres has played only 353 league minutes.",
+   "Not clearly"
+  ],
+  [
+   "The best January addition is already here",
+   "Saka was at 0.59 without penalties before his injury in October. Only Mbeumo has a better rate among wingers with 600 minutes. It's from 598 minutes, so treat it with care. He could return in the next week.",
+   "Likely"
+  ]
+ ],
+ "bars": [
+  "",
+  0.8,
+  [
+   [
+    "Saka",
+    0.59,
+    1
+   ],
+   [
+    "Madueke",
+    0.44,
+    1
+   ],
+   [
+    "Ødegaard",
+    0.44,
+    1
+   ],
+   [
+    "Havertz",
+    0.42,
+    1
+   ],
+   [
+    "Tzolis",
+    0.39,
+    1
+   ],
+   [
+    "Eze",
+    0.37,
+    1
+   ],
+   [
+    "Nusa, Leipzig",
+    0.67,
+    0
+   ],
+   [
+    "Schade, Brentford",
+    0.38,
+    0
+   ],
+   [
+    "Scott, Bournemouth",
+    0.28,
+    0
+   ]
+  ],
+  "xG + xA per 90 in the league this season, without penalties. Red is Arsenal. Nusa's is from 957 minutes in Germany and a different data provider, and may include penalties, so the comparison is rough."
+ ],
+ "targets": [
+  {
+   "n": "Antonio Nusa",
+   "c": "RB Leipzig",
+   "pos": "Left winger, 21",
+   "stage": "Club says no",
+   "price": "€100m or more",
+   "fit": "Yes, if the form is real",
+   "news": "Arsenal's top target, according to several reporters. German reports say personal terms are agreed in principle. Leipzig's sporting director has said publicly that he stays this month, and the summer looks more realistic.",
+   "data": "He would be a clear step up on Tzolis at this season's rate: 5 goals and 8 assists in 1,041 Bundesliga minutes. Last season it was 3 and 3 in 1,554. That's a price of over €100m for about five months of form.",
+   "src": [
+    [
+     "ESPN: Leipzig rule out January",
+     "https://africa.espn.com/football/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer"
+    ],
+    [
+     "Romano, via Now Arsenal",
+     "https://www.nowarsenal.com/transfer-news/fabrizio-romano-provides-new-arsenal-transfer-update-on-top-attacking-target/"
+    ],
+    [
+     "Bundesliga statistics, FotMob",
+     "https://www.fotmob.com/players/1248482/antonio-nusa"
+    ],
+    [
+     "Statistics, ScoutingStats",
+     "https://scoutingstats.ai/player/antonio-nusa-37570379/"
+    ],
+    [
+     "xG and xA, FootyMetrics",
+     "https://www.footymetrics.com/players/1665/antonio-nusa"
+    ]
+   ]
+  },
+  {
+   "n": "Alex Scott",
+   "c": "Bournemouth",
+   "pos": "Central midfielder",
+   "stage": "Linked",
+   "price": "£80m plus add-ons",
+   "fit": "Good player, wrong gap",
+   "news": "talkSPORT reports that Arsenal could rival Chelsea for him, and that Bournemouth would listen at that price.",
+   "data": "He ranks well for his position, 81 out of 100, and wins 61% of his duels. But Rice, Guimarães, Merino, Lewis-Skelly and Zubimendi are already there, and midfield isn't where Arsenal are short.",
+   "src": [
+    [
+     "Window guide, Yahoo Sports",
+     "https://sports.yahoo.com/soccer/articles/arsenal-january-transfer-window-ins-230052278.html"
+    ]
+   ]
+  },
+  {
+   "n": "Kevin Schade",
+   "c": "Brentford",
+   "pos": "Left winger, 25",
+   "stage": "Linked",
+   "price": "Not reported",
+   "fit": "No clear upgrade",
+   "news": "The Evening Standard reports that contract talks have stalled and Brentford are open to offers.",
+   "data": "He is at 0.38 xG + xA per 90, level with Tzolis, and has dropped from 0.50 last season. He'd add depth, not a new level.",
+   "src": [
+    [
+     "Window guide, Yahoo Sports",
+     "https://sports.yahoo.com/soccer/articles/arsenal-january-transfer-window-ins-230052278.html"
+    ]
+   ]
+  },
+  {
+   "n": "Eli Junior Kroupi",
+   "c": "Bournemouth",
+   "pos": "Forward, 20",
+   "stage": "Unlikely now",
+   "price": "About £100m in summer",
+   "fit": "Too early to say",
+   "news": "Long admired by Arsenal, but Bournemouth's manager has dismissed a move this month.",
+   "data": "He fits the striker gap best of these four. He has played 394 league minutes this season, which is too few to judge.",
+   "src": [
+    [
+     "Window guide, Yahoo Sports",
+     "https://sports.yahoo.com/soccer/articles/arsenal-january-transfer-window-ins-230052278.html"
+    ],
+    [
+     "Target list, Premier League News Now",
+     "https://premierleaguenewsnow.com/2026/12/12/arsenal-january-transfer-targets-2027/"
+    ]
+   ]
+  }
+ ],
+ "out": [
+  [
+   "Martín Zubimendi",
+   "Uncertain",
+   "Named by some outlets as the likeliest to go. In November he denied wanting to leave. He has played 113 league minutes, after 1,500 by this stage last season."
+  ],
+  [
+   "Myles Lewis-Skelly",
+   "Staying",
+   "Arteta says he isn't for sale in January, though he has been left out of recent squads."
+  ],
+  [
+   "Cristhian Mosquera",
+   "Staying",
+   "Arteta has ruled out a loan. 169 league minutes."
+  ],
+  [
+   "Viktor Gyökeres",
+   "Not expected",
+   "Out of favour, but a January exit is thought unlikely."
+  ],
+  [
+   "Ethan Nwaneri",
+   "Could return",
+   "On loan at Dortmund. Arsenal can recall him, and talks are expected in the coming weeks."
+  ]
+ ],
+ "done": [],
+ "log": [
+  [
+   "1 January 2027",
+   "The window opened. No first-team deals yet."
+  ]
+ ],
+ "sources": [
+  [
+   "Window dates, Premier League",
+   "https://www.premierleague.com/en/news/4664145/when-does-summer-2026-premier-league-transfer-window-open-and-close"
+  ],
+  [
+   "Window guide, Yahoo Sports",
+   "https://sports.yahoo.com/soccer/articles/arsenal-january-transfer-window-ins-230052278.html"
+  ],
+  [
+   "Mosquera and Dowman loans ruled out, Yahoo Sports",
+   "https://uk.sports.yahoo.com/news/mikel-arteta-already-decided-three-141157657.html"
+  ],
+  [
+   "Zubimendi's denial, North London News",
+   "https://northlondonnews.co.uk/sports/arsenal-fc/martin-zubimendi-denies-arsenal-january-exit-after-mikel-arteta-talks-london-2026/"
+  ],
+  [
+   "Possible exits, Premier League News Now",
+   "https://premierleaguenewsnow.com/2026/12/12/arsenal-january-transfer-targets-2027/"
+  ],
+  [
+   "Saka's return, beIN Sports",
+   "https://www.beinsports.com/en-us/soccer/premier-league/articles/saka-ahead-of-schedule-but-arsenal-will-not-rush-him-back-2026-12-23"
+  ]
+ ]
+}

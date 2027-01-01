@@ -1,0 +1,578 @@
+{
+ "arsenal": {
+  "headline": "Six points clear, without their best weapon",
+  "lede": "Arsenal are as good in open play as last season. But the set-piece advantage that set them apart has gone, and Fulham showed it again.",
+  "match": "2026-12-30",
+  "xi": [
+   [
+    "Tzolis",
+    "Havertz",
+    "Madueke"
+   ],
+   [
+    "Bruno G.",
+    "Rice",
+    "Ødegaard"
+   ],
+   [
+    "Hincapie",
+    "Gabriel",
+    "Saliba",
+    "J.Timber"
+   ],
+   [
+    "Raya"
+   ]
+  ],
+  "feature": "d-rice",
+  "lines": [
+   [
+    "The set-piece edge has gone",
+    "Worth +0.31 xG a game last season, +0.02 now. Half of what they've conceded came in three games.",
+    "Likely",
+    "d-setpieces"
+   ],
+   [
+    "Rice has a new job",
+    "Half the touches in the box, a third more passes into the final third.",
+    "Strong",
+    "d-rice"
+   ],
+   [
+    "Gabriel is losing duels",
+    "50% won, from 67% at this stage last season.",
+    "Likely",
+    "d-gabriel"
+   ],
+   [
+    "Leakier with Guimarães starting",
+    "1.33 xG conceded a game with him, 0.63 without. His games have been harder.",
+    "Open",
+    "d-guimaraes"
+   ],
+   [
+    "Strong against the strong",
+    "14 points from seven games against the top eight. It was 9 last season.",
+    "Strong",
+    "team"
+   ]
+  ],
+  "next": {
+   "for": "Ipswich Town",
+   "tests": [
+    [
+     "Win the set-piece battle",
+     "At least 0.4 xG for, under 0.2 against"
+    ],
+    [
+     "Gabriel above 50% in duels",
+     "45% over his last eight"
+    ],
+    [
+     "Under 0.8 xG conceded",
+     "Managed once in the last eight"
+    ],
+    [
+     "Progress without Rice, if he's rested",
+     "Watch who passes into the final third"
+    ]
+   ]
+  },
+  "matches": {
+   "2026-12-30": {
+    "title": "Deserved, and tighter than it should have been",
+    "paras": [
+     "Arsenal made enough in the first half to win twice. Two chances did most of it: Hincapié's equaliser (0.92 xG) and Tzolis's winner (0.93). After the break they managed about 0.5 xG and never found the third goal. Fulham barely threatened in that half either.",
+     "The warning was familiar. Fulham got 0.83 of their 1.14 xG from set pieces, and won the duels 49 to 40."
+    ],
+    "goals": [
+     [
+      "12'",
+      "Bassey",
+      "Charles crossed after a corner and Bassey finished from close range."
+     ],
+     [
+      "20'",
+      "Hincapié",
+      "Madueke crossed and the left-back slid in to convert."
+     ],
+     [
+      "41'",
+      "Tzolis",
+      "Raya threw it out from his own box, Havertz beat Robinson to it and squared."
+     ]
+    ],
+    "shots": [
+     [
+      8,
+      "A",
+      0.23,
+      "Hincapié"
+     ],
+     [
+      12,
+      "O",
+      0.6,
+      "Bassey",
+      1
+     ],
+     [
+      17,
+      "A",
+      0.06,
+      "Guimarães"
+     ],
+     [
+      20,
+      "A",
+      0.92,
+      "Hincapié",
+      1
+     ],
+     [
+      24,
+      "A",
+      0.02,
+      "Gabriel"
+     ],
+     [
+      24,
+      "O",
+      0.1,
+      "Castagne"
+     ],
+     [
+      26,
+      "A",
+      0.16,
+      "Gabriel"
+     ],
+     [
+      26,
+      "A",
+      0.1,
+      "Guimarães"
+     ],
+     [
+      28,
+      "O",
+      0.22,
+      "Muniz"
+     ],
+     [
+      34,
+      "O",
+      0.07,
+      "Muniz"
+     ],
+     [
+      39,
+      "A",
+      0.02,
+      "Ødegaard"
+     ],
+     [
+      41,
+      "O",
+      0.02,
+      "Charles"
+     ],
+     [
+      41,
+      "A",
+      0.93,
+      "Tzolis",
+      1
+     ],
+     [
+      50,
+      "O",
+      0.09,
+      "Cairney"
+     ],
+     [
+      53,
+      "A",
+      0.07,
+      "Guimarães"
+     ],
+     [
+      59,
+      "A",
+      0.06,
+      "Madueke"
+     ],
+     [
+      63,
+      "A",
+      0.11,
+      "Ødegaard"
+     ],
+     [
+      64,
+      "O",
+      0.06,
+      "Charles"
+     ],
+     [
+      70,
+      "A",
+      0.08,
+      "Tzolis"
+     ],
+     [
+      70,
+      "A",
+      0.04,
+      "Guimarães"
+     ],
+     [
+      70,
+      "A",
+      0.08,
+      "Guimarães"
+     ],
+     [
+      76,
+      "O",
+      0.02,
+      "Charles"
+     ],
+     [
+      80,
+      "A",
+      0.03,
+      "Gyökeres"
+     ]
+    ],
+    "note": "Shot timeline from ESPN, whose total for Arsenal is 2.88 xG. The main source says 3.04, and other sites start at 2.21. Goal descriptions follow Sky Sports."
+   }
+  },
+  "dives": [
+   {
+    "id": "d-rice",
+    "player": "rice",
+    "kind": "Player",
+    "date": "1 January 2027",
+    "title": "Rice isn't fading. He's playing further back.",
+    "sum": "He looks less potent because he's rarely near goal. He creates as much as ever.",
+    "stat": [
+     "0.8",
+     "touches in the box per 90, from 1.7"
+    ],
+    "blocks": [
+     [
+      "p",
+      "The eye is right that he looks less potent. His threat near goal has shrunk for two years running. But among the league's regular central midfielders only Granit Xhaka passes into the final third more often, and his expected assists haven't moved."
+     ],
+     [
+      "pair",
+      "rice",
+      [
+       "xi",
+       "f3",
+       "to",
+       "sh",
+       "tb",
+       "re"
+      ]
+     ],
+     [
+      "h",
+      "The explanations, tested"
+     ],
+     [
+      "hyp",
+      [
+       [
+        "Fatigue",
+        "1,930 minutes in all competitions, against 1,924 at this point last season. Distance covered has crept up, from 10.9 to 11.3 km per 90. He creates more, not less, on four days' rest or fewer. International minutes, such as any at the World Cup, aren't in the data, so a slow build-up can't be ruled out.",
+        "No sign of it"
+       ],
+       [
+        "A yearly dip",
+        "In 2024/25, games 13 to 18 were his most creative spell. In 2025/26 the same spell was among his least. There is no repeating winter slump.",
+        "No"
+       ],
+       [
+        "The memory of spring",
+        "Half right. In spring 2025 he had 4 touches in the box per 90, and his two free kicks against Real Madrid came that April. Spring 2026 had no such surge.",
+        "2025 only"
+       ],
+       [
+        "His partner",
+        "Guimarães makes 5.6 recoveries per 90, against Zubimendi's 3.2, and gets into the box more than twice as often. But Rice stays just as deep without him, so this looks like the plan rather than one man's effect.",
+        "Not less work"
+       ],
+       [
+        "The opposition",
+        "In the 13 fixtures he has played in both seasons, shots fell from 1.3 to 0.7 and final-third passes rose from 8.6 to 12.3.",
+        "No"
+       ],
+       [
+        "A deeper role",
+        "Touches in the box have halved while touches overall haven't moved. It fits everything above.",
+        "Best fit"
+       ]
+      ]
+     ],
+     [
+      "log",
+      "rice"
+     ],
+     [
+      "h",
+      "The part to watch"
+     ],
+     [
+      "p",
+      "His recoveries are down from 5.2 to 4.3 per 90. That could still be noise, but it's the first place a real decline would show."
+     ]
+    ],
+    "art": "role",
+    "status": "New",
+    "game": 18,
+    "track": [
+     "player",
+     "rice",
+     "box",
+     1,
+     "Rice's touches in the box per 90. Back above 1.5 would undo the claim."
+    ],
+    "checks": []
+   },
+   {
+    "id": "d-gabriel",
+    "player": "gabriel",
+    "kind": "Player",
+    "date": "1 January 2027",
+    "title": "The sharper decline is Gabriel's",
+    "sum": "He has gone from winning two duels in three to one in two.",
+    "stat": [
+     "50%",
+     "of duels won, from 67%"
+    ],
+    "blocks": [
+     [
+      "p",
+      "Gabriel won 67% of his duels at this stage last season, fourth among the league's regular defenders. This season it's 50%, or 62nd of 79. This isn't a bad month measured against a good one: he won 63% two seasons ago and 64% in the second half of last season."
+     ],
+     [
+      "pair",
+      "gabriel",
+      [
+       "du",
+       "ae",
+       "cl",
+       "in",
+       "re",
+       "f3"
+      ]
+     ],
+     [
+      "h",
+      "What it is, and what it isn't"
+     ],
+     [
+      "hyp",
+      [
+       [
+        "Losing more, or winning fewer?",
+        "Mostly losing more. He loses 3.9 duels per 90, from 2.9. Ground duels won are only slightly down. The big drop is in the air, from 3.5 won to 2.0.",
+        "Aerial first"
+       ],
+       [
+        "A missing partner",
+        "He won 54% beside Konsa and 38% in four games beside Saliba. So Saliba's return hasn't fixed it, though four games is very little.",
+        "Not so far"
+       ],
+       [
+        "Everything is down",
+        "No. Recoveries have more than doubled, from 1.4 to 3.2, and he is dribbled past no more than before. He may be defending differently, sweeping up rather than contesting.",
+        "No"
+       ],
+       [
+        "Plain luck",
+        "Chance would produce a fall this big about 3% of the time. He is one of 16 players checked, though, so one such result could turn up anyway.",
+        "Possible"
+       ]
+      ]
+     ],
+     [
+      "log",
+      "gabriel"
+     ],
+     [
+      "h",
+      "Why it matters"
+     ],
+     [
+      "p",
+      "Arsenal now concede 0.32 set-piece xG a game, from 0.18. A centre-back losing in the air fits that, but the data can't prove one causes the other."
+     ]
+    ],
+    "art": "duel",
+    "status": "New",
+    "game": 18,
+    "track": [
+     "player",
+     "gabriel",
+     "duel",
+     0,
+     "Gabriel's share of duels won, in percent. Back above 60 would undo the claim."
+    ],
+    "checks": []
+   },
+   {
+    "id": "d-guimaraes",
+    "player": "brunog",
+    "kind": "Open case",
+    "date": "1 January 2027",
+    "title": "Are Arsenal leakier with Guimarães?",
+    "sum": "The gap is big. So is the difference in the games he's played.",
+    "stat": [
+     "1.33",
+     "xG conceded with him starting, 0.63 without"
+    ],
+    "blocks": [
+     [
+      "p",
+      "Arsenal have conceded 1.33 xG a game in his 11 league starts and 0.63 in the other seven. Opponents have had 24.5 touches in the box against 16.1. The attack has been identical: 1.80 and 1.79 xG."
+     ],
+     [
+      "bars",
+      "xG conceded per game",
+      [
+       [
+        "Guimarães starts (11)",
+        1.33
+       ],
+       [
+        "He doesn't (7)",
+        0.63
+       ]
+      ],
+      1.6
+     ],
+     [
+      "h",
+      "Before blaming him"
+     ],
+     [
+      "hyp",
+      [
+       [
+        "Harder games",
+        "Partly. His opponents average 1.64 xG a game against others; the rest average 1.42. Allowing for that, the gap shrinks from 0.70 to 0.48.",
+        "Explains a third"
+       ],
+       [
+        "Timing",
+        "He started seven of the last eight, when Arsenal were worse at everything defensively. The one he missed, at Palace, was their best. That's suggestive, but it's a single game.",
+        "Can't separate"
+       ],
+       [
+        "His own defending",
+        "It's good. He makes 5.6 recoveries per 90 and wins 60% of his duels, both better than Zubimendi managed beside Rice last season.",
+        "Not the cause"
+       ],
+       [
+        "The space behind him",
+        "He has 2.6 touches in the box per 90, where Zubimendi had 1.1. Two midfielders ahead of Rice leaves more to cover. It's the most plausible link, and it needs video to settle.",
+        "Plausible"
+       ]
+      ]
+     ],
+     [
+      "h",
+      "Verdict"
+     ],
+     [
+      "p",
+      "Unproven. With the opposition allowed for, a gap this size would appear by chance about one time in eight. The fairest test will be his next few starts against weaker sides."
+     ]
+    ],
+    "art": "gap",
+    "status": "Open",
+    "game": 18,
+    "track": [
+     "starts",
+     "Bruno G.",
+     "",
+     2,
+     "xG conceded a game when Guimarães starts. Below 1.0 would close the case in his favour."
+    ],
+    "checks": []
+   },
+   {
+    "id": "d-setpieces",
+    "kind": "Team",
+    "date": "1 January 2027",
+    "title": "Where did the set-piece edge go?",
+    "sum": "The best in the league for two seasons. Now it's average.",
+    "stat": [
+     "+0.02",
+     "xG a game from set pieces, from +0.31"
+    ],
+    "blocks": [
+     [
+      "p",
+      "At this stage of each of the last two seasons Arsenal had the league's best set-piece balance: xG created minus xG conceded. Now they sit mid-table. The fall accounts for about 70% of the drop in their overall xG difference. In open play they've barely moved."
+     ],
+     [
+      "setp"
+     ],
+     [
+      "h",
+      "Both ends slipped"
+     ],
+     [
+      "p",
+      "They create 0.34 set-piece xG a game, from 0.49, and win fewer corners: 5.2, from 5.9. They concede 0.32, from 0.18."
+     ],
+     [
+      "h",
+      "How sure is this?"
+     ],
+     [
+      "p",
+      "Fairly. Shuffling the matches at random produces a gap this big about 5% of the time, or 2% against the whole of last season. But three games, against Newcastle, Bournemouth and Fulham, hold half of everything they've conceded this way. Why it happened is a different question: delivery, personnel, coaching and opponents adapting would all look the same here."
+     ]
+    ],
+    "art": "corner",
+    "status": "New",
+    "game": 18,
+    "track": [
+     "team",
+     "set",
+     "",
+     2,
+     "Set-piece xG difference a game. Back above +0.20 would mean the edge has returned."
+    ],
+    "checks": []
+   }
+  ],
+  "questions": [
+   [
+    "Is Rice fading?",
+    "No, he's playing deeper",
+    "d-rice"
+   ],
+   [
+    "What happened to set pieces?",
+    "The edge has gone",
+    "d-setpieces"
+   ],
+   [
+    "What's wrong with Gabriel?",
+    "He's losing duels",
+    "d-gabriel"
+   ],
+   [
+    "Does Guimarães cost them?",
+    "Maybe. It's unproven",
+    "d-guimaraes"
+   ]
+  ]
+ }
+}

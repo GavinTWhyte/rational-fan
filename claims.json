@@ -1,0 +1,264 @@
+{
+ "list": [
+  {
+   "id": "t-city",
+   "no": 1,
+   "date": "1 January 2027",
+   "claim": "City's cheating changed the league",
+   "verdict": "Half right",
+   "title": "It may well have changed who won. It hardly changed how equal the league was.",
+   "sum": "Three titles and eight top-four finishes came in the seasons covered by the ruling. But England grew no more lopsided than its rivals in those years.",
+   "stat": [
+    "3",
+    "titles won in the nine seasons covered by the ruling"
+   ],
+   "art": "scales",
+   "blocks": [
+    [
+     "p",
+     "In September 2026 an independent commission upheld nearly all of the Premier League's charges against Manchester City, covering 2009/10 to 2017/18. It found more than £830m of income was overstated, about £92m a season. City deny it and have appealed. A ruling is expected in late January, and no punishment has been set."
+    ],
+    [
+     "p",
+     "So this takes the findings as they stand and asks what they did to the football."
+    ],
+    [
+     "h",
+     "Who was next in line"
+    ],
+    [
+     "p",
+     "City won three titles in those nine seasons, and the margin decides how much the money could have mattered."
+    ],
+    [
+     "table",
+     [
+      "Title",
+      "City won by",
+      "Next in line"
+     ],
+     [
+      [
+       "2011/12",
+       "Goal difference",
+       "Man Utd"
+      ],
+      [
+       "2013/14",
+       "2 points",
+       "Liverpool"
+      ],
+      [
+       "2017/18",
+       "19 points",
+       "Man Utd"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Delete every City match and those same clubs finish top each time. That isn't a replay of history, but it shows nobody else was hiding behind them."
+    ],
+    [
+     "p",
+     "City also finished in the top four in eight of the nine seasons. The club first in line for the place was Tottenham four times, then Everton, Man Utd, Arsenal and Chelsea once each."
+    ],
+    [
+     "h",
+     "The best case against the claim"
+    ],
+    [
+     "hyp",
+     [
+      [
+       "The first title came before the spending cap",
+       "The Premier League's profit rules weren't yet in force in 2011/12. City's owner could have put the money in openly. For those early seasons the breach is mainly about false accounts, so it's hard to say that title needed the deception.",
+       "Strong point"
+      ],
+      [
+       "The league stayed as competitive",
+       "The gap between strong and weak clubs barely moved: 0.43 in the nine seasons before, 0.45 in the nine covered. Champions needed 88 points in both periods.",
+       "Holds up"
+      ],
+      [
+       "Others had already spent their way up",
+       "Chelsea won with 95 and 91 points in 2004/05 and 2005/06. Three clubs shared the nine titles before City's rise, and four shared the next nine.",
+       "Holds up"
+      ],
+      [
+       "2017/18 was too big to be money alone",
+       "A 19-point margin is hard to overturn. But the squad that did it was built during the seasons in the ruling, so the margin doesn't clear it.",
+       "Cuts both ways"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "England against the rest"
+    ],
+    [
+     "p",
+     "If City broke the league, England should have become more unequal than its neighbours. Spain, Germany and France all moved further."
+    ],
+    [
+     "pairs",
+     [
+      "2000/01 to 2008/09",
+      "2009/10 to 2017/18"
+     ],
+     0.28,
+     0.5,
+     2,
+     [
+      [
+       "Spain",
+       0.341,
+       0.473
+      ],
+      [
+       "France",
+       0.316,
+       0.387
+      ],
+      [
+       "Germany",
+       0.376,
+       0.418
+      ],
+      [
+       "England",
+       0.429,
+       0.447
+      ],
+      [
+       "Italy",
+       0.426,
+       0.44
+      ]
+     ],
+     "The spread of points per game between clubs. Higher means less equal. England started as the least equal of the five."
+    ],
+    [
+     "h",
+     "The five titles that came after"
+    ],
+    [
+     "p",
+     "City won five more titles from 2018/19 to 2023/24. Those seasons aren't in the ruling, but the squad didn't start from scratch. This is the share of City's league minutes played by men already there in 2017/18."
+    ],
+    [
+     "bars",
+     "%",
+     100,
+     [
+      [
+       "2018/19",
+       96,
+       1
+      ],
+      [
+       "2020/21",
+       67,
+       1
+      ],
+      [
+       "2021/22",
+       64,
+       1
+      ],
+      [
+       "2022/23",
+       45,
+       0
+      ],
+      [
+       "2023/24",
+       35,
+       0
+      ]
+     ],
+     "Title seasons only. Some of these players, such as Phil Foden, came through the academy."
+    ],
+    [
+     "p",
+     "This is the strongest version of the claim. The 2018/19 title, won by one point from Liverpool, was played almost entirely by the squad built in the years under the ruling. By the time Arsenal finished second in 2023 and 2024, most of the minutes came from later signings."
+    ],
+    [
+     "h",
+     "What it cost Arsenal"
+    ],
+    [
+     "p",
+     "Less than the grievance suggests, going by the table. One Champions League place, in 2016/17, when they finished fifth, a point off fourth. And one final, the 2018 League Cup, lost 3–0. Arsenal never finished second to City in the seasons covered."
+    ],
+    [
+     "p",
+     "The less visible cost was players. Adebayor, Kolo Touré, Clichy, Nasri and Sagna all went from Arsenal to City between 2009 and 2014. Arsenal were paid about £71m, but it was a direct rival getting stronger."
+    ],
+    [
+     "h",
+     "The verdict"
+    ],
+    [
+     "p",
+     "Half right. Individual clubs may well have lost titles, places and money, and the 2013/14 and 2018/19 margins are thin enough for it to matter. But the idea that City made the whole league less competitive doesn't show up in the results. Nobody can show what City would have won within the rules, and the commission hasn't tried to."
+    ]
+   ],
+   "undo": "An appeal that overturns the main findings would remove the basis for this. A season-by-season figure for City's overspending would allow a much better test.",
+   "status": "Open",
+   "checks": [],
+   "sources": [
+    [
+     "Premier League statement, 29 September 2026",
+     "https://www.premierleague.com/en/news/4727779"
+    ],
+    [
+     "Sky Sports on the full written reasons",
+     "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
+    ],
+    [
+     "Farrer & Co on what rival clubs can claim",
+     "https://www.farrer.co.uk/news-and-insights/manchester-citys-115-charges-can-the-other-clubs-sue/"
+    ],
+    [
+     "The five Arsenal players, Bleacher Report",
+     "https://bleacherreport.com/articles/2701048-did-bacary-sagna-and-company-perform-better-for-arsenal-or-manchester-city"
+    ],
+    [
+     "The £71m total, Daily Mirror via Inkl",
+     "https://www.inkl.com/news/gabriel-jesus-puts-end-to-arsenal-s-71m-misery-as-man-city-star-finally-makes-decision"
+    ],
+    [
+     "Results since 1995, football-datasets",
+     "https://github.com/datasets/football-datasets"
+    ],
+    [
+     "Player minutes, vaastav's FPL archive",
+     "https://github.com/vaastav/Fantasy-Premier-League"
+    ]
+   ]
+  }
+ ],
+ "queue": [
+  [
+   "Chelsea have found a way round the spending rules",
+   "Long contracts, sales to sister companies and a squad treated as an investment. Is it clever, risky or both?"
+  ],
+  [
+   "Brentford just outsmart everyone",
+   "They sell their best players and their managers, and stay up anyway. How much is skill, and would it work elsewhere?"
+  ],
+  [
+   "The Premier League is rich but dull",
+   "Goals and open play against Spain, Germany, Italy and France."
+  ],
+  [
+   "Sharing TV money evenly makes a fairer league",
+   "England shares it most evenly of the big leagues. Does that show up in the table?"
+  ],
+  [
+   "Attackers get found out in the Premier League",
+   "What happens to forwards' numbers when they arrive, and when they leave."
+  ]
+ ]
+}
